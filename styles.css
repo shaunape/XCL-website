@@ -1,0 +1,403 @@
+html {
+  background: #ffffff;
+}
+
+body 
+{
+	
+}
+/* GLOBAL STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+/* 🔒 LOCK PAGE BACKGROUND (PUT IT HERE) */
+html, body {
+  background-color: rgb(255, 255, 255);
+}
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: #ffffff;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 72px;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(8px);
+  z-index: 999;
+}
+
+.nav-inner {
+  max-width: 1200px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 32px;
+}
+
+.nav-links a {
+  position: relative;
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+  opacity: 0.85;
+  transition: opacity 0.2s ease;
+}
+
+.nav-links a:hover {
+  opacity: 1;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0%;
+  height: 2px;
+  background: #ffffff;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+
+/* SHARED DARK ANIMATED BACKGROUND */
+.dark-animated-bg {
+  background: linear-gradient(
+    -45deg,
+    #0a0a0a,
+    #b0b0b0,
+    #1a1a1a,
+    #b0b0b0
+  );
+  background-size: 400% 400%;
+  animation: heroGradient 18s ease infinite;
+}
+
+/* HERO SECTION */
+#hero {
+  height: 100vh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+
+.animate-text {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.highlight {
+    color: #000000;
+    font-size: 1.2em;
+}
+
+
+
+#about {
+    padding: 100px 20px;
+    font-size: 1.4rem;
+    text-align: center;
+    background-color: rgb(255, 255, 255);   /* FORCE solid background */
+    transform: translateY(50px);
+    transition: all 0.8s ease;
+}
+
+#about.reveal {
+  transform: translateY(0);
+}
+
+
+
+
+
+
+
+/* New #2 Code Paste Animated Parts */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: rgb(42, 42, 42);
+  color: #fff;
+  scroll-behavior: smooth;
+}
+
+
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: flex-start; /* 👈 NOT center */
+  justify-content: center;
+  padding-top: 8vh;       /* 👈 pushes content INTO blue circle (lower number pushes higher.higher number pushes lower)*/
+  background: linear-gradient(
+    120deg,
+    #0b0b0d,
+    #b0b0b0,
+    #0f0f12,
+    #b0b0b0
+  );
+  background-size: 400% 400%;
+  animation: heroGradient 18s ease infinite;
+}
+@keyframes heroGradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.hero-inner {
+  text-align: center;
+
+}
+
+.hero h1 {
+  font-size: 4rem;
+  letter-spacing: 6px;
+}
+
+.hero p {
+  margin-top: 10px;
+  opacity: 0.8;
+}
+
+/* BUTTONS */
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 14px 34px;
+  border-radius: 30px;
+  background: #eaeaea;
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(255,255,255,0.25);
+}
+
+
+.contact-btn {
+  display: inline-block;
+  padding: 14px 36px;
+  background: #eaeaea;
+  color: rgb(0, 0, 0);
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  z-index: 2;
+  position: relative;
+}
+
+.contact-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(255, 255, 255, 0.25);
+}
+
+/* SECTIONS */
+.section {
+  padding: 120px 10%;
+  text-align: center;
+}
+
+.section.dark {
+  background: #000000;
+}
+
+.section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+/* ROSTER CARDS */
+.cards {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #111;
+  padding: 40px;
+  width: 260px;
+  border-radius: 16px;
+  transition: transform 0.2s;
+}
+
+.card span {
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+/* ACHIEVEMENTS */
+.achievements {
+  list-style: none;
+  font-size: 1.3rem;
+}
+
+.achievements li {
+  margin: 15px 0;
+}
+#achievements {
+  background: #111;
+}
+/* FOOTER */
+footer {
+  padding: 30px;
+  text-align: center;
+  opacity: 0.6;
+}
+
+/* SCROLL REVEAL */
+.reveal {
+  transform: translateY(60px);
+  transition: all 0.8s ease;
+}
+
+.reveal.active {
+  transform: translateY(0);
+}
+
+
+/* Step 2: Fix the CSS About Section */
+/* ABOUT SECTION FIX */
+#about {
+  background: rgb(42, 42, 42);
+}
+
+.about-inner {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+/* About Button */
+.about-btn {
+  display: inline-block;
+  padding: 14px 36px;
+  background: #eaeaea;
+  color: rgb(0, 0, 0);
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  z-index: 2;
+  position: relative;
+}
+
+.about-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(255, 255, 255, 0.25);
+}
+
+/* STEP 3 – Prevent reveal overlap */
+.reveal {
+  will-change: transform, opacity;
+}
+
+
+/* Prevent reveal overlap */
+.reveal {
+  will-change: transform, opacity;
+}
+
+#contact {
+  background: #000;          /* solid black */
+  position: relative;
+  z-index: 5;
+  isolation: isolate;        /* 🔑 stops background bleed */
+}
+#achievements {
+  background: rgb(42, 42, 42);
+  position: relative;
+  z-index: 4;
+  isolation: isolate;
+}
+
+
+.socials a {
+  text-decoration: none;   /* removes "_" underline */
+  color: inherit;          /* stops blue link color */
+}
+.socials i {
+  font-size: 1.2rem;
+}
+
+/* Brand colors */
+.socials .fa-twitch {
+  color: #9146FF;
+}
+
+.socials .fa-twitter {
+  color: #1DA1F2;
+}
+
+.socials .fa-instagram {
+  color: #E1306C;
+}
+
+.socials .fa-tiktok {
+  color: #ffffff;
+}
+
+.socials {
+  margin-top: 12px;
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+.socials a:hover i {
+  transform: scale(1.15);
+  filter: brightness(1.2);
+}
+
+.socials i {
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
